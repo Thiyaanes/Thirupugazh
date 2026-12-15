@@ -39,6 +39,6 @@
   "build": "expo export --platform web",
   "predeploy": "npm run build",
   "deploy": "gh-pages --nojekyll -d dist"
-}
+},
   "private": true
 }
